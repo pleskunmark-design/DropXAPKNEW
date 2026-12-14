@@ -1,0 +1,7 @@
+{
+  "appId": "com.dropx.app",
+  "appName": "DropX",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "android": { "allowMixedContent": false }
+}
